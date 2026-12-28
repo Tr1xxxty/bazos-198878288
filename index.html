@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Repas turba výmenným spôsobom aj oprava — Michalovce</title>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f7faff;--surface:#eaf2ff;--surface2:#ffffff;--text:#0d1f33;--muted:#5b7590;
+  --accent:#1d63e6;--accent2:#37b0f0;--on-accent:#ffffff;--line:rgba(13,31,51,.10);--glow:rgba(29,99,230,.20);
+  --r-sm:12px;--r-md:16px;--r-lg:24px;--r-xl:32px;--pill:999px;
+  --shadow-s:0 1px 2px rgba(0,0,0,.04),0 8px 24px -18px rgba(0,0,0,.35);
+  --shadow-m:0 24px 60px -32px rgba(0,0,0,.45);
+  --wrap:1200px;
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-feature-settings:"kern" 1;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{margin:0;line-height:1.06;letter-spacing:-.035em;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(36px,5.6vw,68px)}
+h2{font-size:clamp(26px,3.6vw,44px)}
+h3{font-size:20px;line-height:1.25;letter-spacing:-.02em}
+p{margin:0}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 clamp(20px,4vw,32px)}
+.muted{color:var(--muted)}
+section{padding:clamp(40px,5.5vw,76px) 0}
+section.tight{padding:clamp(20px,3vw,40px) 0}
+section.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:var(--pill);background:var(--accent)}
+.sec-top{max-width:760px;margin-bottom:clamp(28px,4vw,48px)}
+.sec-top h2{margin-top:14px}
+.sec-top p{margin-top:14px;font-size:18px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border:0;border-radius:var(--pill);font:600 16px/1 inherit;cursor:pointer;white-space:nowrap;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-main{background:var(--accent);color:var(--on-accent);box-shadow:0 14px 30px -16px var(--glow),0 2px 6px -2px var(--glow)}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 22px 44px -18px var(--glow)}
+.btn-ghost{background:var(--surface2);color:var(--text);border:1px solid var(--line)}
+.btn-ghost:hover{transform:translateY(-2px)}
+.btn-sm{min-height:46px;padding:0 22px;font-size:15px}
+/* верхняя полоса + шапка */
+.topbar{background:var(--surface);border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:46px;flex-wrap:wrap}
+.topbar a{color:var(--text);font-weight:600}
+.site-head{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+.site-head .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.02em;font-size:17px}
+.mark{width:34px;height:34px;border-radius:var(--r-sm);background:linear-gradient(140deg,var(--accent),var(--accent2));box-shadow:0 10px 22px -12px var(--glow)}
+/* герой */
+.hero{padding:clamp(28px,4vw,56px) 0 clamp(32px,4.5vw,64px)}
+.hero-in{display:grid;gap:clamp(32px,4vw,56px)}
+.hero-cols{display:grid;gap:clamp(32px,4vw,64px);align-items:center}
+@media(min-width:960px){.hero-cols{grid-template-columns:1.05fr .95fr}}
+.hero-center{max-width:860px;margin:0 auto;text-align:center}
+.hero-center .cta{justify-content:center}
+.hero-center .pill-row{justify-content:center}
+.hero h1{margin-top:22px}
+.hero .lead{margin-top:20px;font-size:clamp(17px,1.5vw,20px);color:var(--muted);max-width:62ch}
+.hero-center .lead{margin-left:auto;margin-right:auto}
+.pill-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:var(--pill);background:var(--surface);border:1px solid var(--line);font-size:14px;font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.under-cta{margin-top:16px;font-size:14px;color:var(--muted)}
+.hero-fig{margin:0}
+.hero-fig img{width:100%;aspect-ratio:4/3;max-height:min(64vh,540px);object-fit:cover;border-radius:var(--r-xl);box-shadow:var(--shadow-m)}
+@media(max-width:959px){.hero-fig img{aspect-ratio:16/10;max-height:none}}
+.price-tag{display:inline-flex;align-items:baseline;gap:12px;margin-top:26px;padding:14px 22px;border-radius:var(--r-md);background:var(--surface2);border:1px solid var(--line);box-shadow:var(--shadow-s)}
+.price-tag span{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.price-tag b{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.03em}
+/* метрики: строка с разделителями, без «плиток» */
+.metrics{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+@media(min-width:720px){.metrics{grid-template-columns:repeat(3,1fr)}}
+.metric{background:var(--surface2);padding:clamp(22px,3vw,34px)}
+.metric-v{font-size:clamp(24px,2.6vw,32px);font-weight:800;letter-spacing:-.03em}
+.metric-l{margin-top:6px;font-size:15px;color:var(--muted)}
+/* услуги */
+.svc-grid{display:grid;gap:20px}
+@media(min-width:720px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
+.svc-grid.c2b{grid-template-columns:repeat(auto-fit,minmax(430px,1fr))}
+.svc{background:var(--surface2);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(22px,2.4vw,30px);box-shadow:var(--shadow-s);transition:transform .2s ease,box-shadow .2s ease}
+.svc:hover{transform:translateY(-3px);box-shadow:var(--shadow-m)}
+.svc-n{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:var(--pill);background:var(--surface);border:1px solid var(--line);font-size:14px;font-weight:800;color:var(--accent);margin-bottom:18px}
+.svc h3{margin-bottom:10px}
+/* преимущества */
+.split{display:grid;gap:clamp(28px,4vw,56px);align-items:center}
+@media(min-width:960px){.split{grid-template-columns:1fr 1fr}}
+.panel{background:var(--surface2);border:1px solid var(--line);border-radius:var(--r-xl);padding:clamp(24px,3vw,44px);box-shadow:var(--shadow-s)}
+ul.checks{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+ul.checks li{display:flex;gap:14px;align-items:flex-start;font-size:17px}
+.ic{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:var(--pill);font-size:14px;font-weight:800}
+.ic-ok{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent)}
+.shots{display:grid;gap:16px}
+@media(min-width:620px){.shots{grid-template-columns:repeat(2,1fr)}}
+.shots img{width:100%;aspect-ratio:16/11;object-fit:cover;border-radius:var(--r-lg);box-shadow:var(--shadow-s)}
+/* FAQ: список с разделителями, как у Stripe */
+.faq{max-width:860px;margin:0 auto;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 4px;cursor:pointer;font-size:18px;font-weight:700;list-style:none}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary i{position:relative;width:22px;height:22px;flex:0 0 auto;border-radius:var(--pill);background:var(--surface);border:1px solid var(--line)}
+.faq-item summary i::before,.faq-item summary i::after{content:"";position:absolute;inset:50% 6px auto;height:2px;background:var(--accent);transform:translateY(-50%)}
+.faq-item summary i::after{transform:translateY(-50%) rotate(90deg);transition:transform .2s ease}
+.faq-item[open] summary i::after{transform:translateY(-50%) rotate(0)}
+.faq-item p{padding:0 4px 26px;font-size:16px;max-width:70ch}
+/* форма + контакт */
+.dopyt{display:grid;gap:20px}
+@media(min-width:900px){.dopyt{grid-template-columns:1.1fr .9fr}}
+.field{display:grid;gap:8px}
+.field label{font-size:14px;font-weight:700}
+.field input,.field textarea{width:100%;padding:16px 18px;border-radius:var(--r-md);border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
+.field input:focus,.field textarea:focus{outline:2px solid color-mix(in srgb,var(--accent) 45%,transparent);outline-offset:1px;border-color:transparent}
+form{display:grid;gap:16px}
+.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:14px;font-size:17px}
+.contact-list li{display:flex;gap:12px;align-items:center}
+.contact-list a{font-weight:700}
+/* финальный CTA */
+.cta-final{position:relative;overflow:hidden;border-radius:var(--r-xl);padding:clamp(36px,6vw,80px);background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on-accent);text-align:center;box-shadow:var(--shadow-m)}
+.cta-final::after{content:"";position:absolute;inset:auto -10% -60% -10%;height:70%;background:radial-gradient(ellipse at center,rgba(255,255,255,.25),transparent 70%)}
+.cta-final h2,.cta-final p{position:relative}
+.cta-final p{margin-top:16px;font-size:18px;opacity:.92;max-width:56ch;margin-left:auto;margin-right:auto}
+.cta-final .cta{justify-content:center}
+.cta-final .btn-main{background:var(--on-accent);color:var(--accent);box-shadow:none}
+.cta-final .btn-ghost{background:rgba(255,255,255,.14);color:var(--on-accent);border-color:rgba(255,255,255,.36)}
+/* подвал + мобильная панель */
+footer{border-top:1px solid var(--line);padding:clamp(32px,5vw,56px) 0;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;gap:10px;padding:12px clamp(16px,4vw,24px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+.mobile-bar .btn{flex:1}
+@media(max-width:719px){.mobile-bar{display:flex}body{padding-bottom:84px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Michalovce</span><a href="tel:+421944344053">0944 344 053</a></div></div>
+
+<header class="site-head"><div class="wrap">
+  <div class="brand"><span class="mark"></span>3H Slovakia s.r.o.</div>
+  <div class="pill-row" style="margin:0">
+    <a class="btn btn-main btn-sm" href="tel:+421944344053">Zavolať</a>
+  </div>
+</div></header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-in">
+      <div class="hero-cols"><div>
+              <span class="eyebrow">Michalovce</span>
+              <h1>Repas turba výmenným spôsobom aj oprava</h1>
+              <p class="lead">Opravíme alebo vymeníme turbodúchadlo pre osobné, nákladné, poľnohospodárske aj stavebné stroje — so zárukou 12 mesiacov.</p>
+              <div class="price-tag"><span>Cena</span><b>Dohodou</b></div>
+              <div class="cta">
+                <a class="btn btn-main" href="tel:+421944344053">Zavolať 0944 344 053</a>
+                <a class="btn btn-ghost" href="https://wa.me/421944344053?text=Dobr%C3%BD%20de%C5%88%2C%20m%C3%A1m%20z%C3%A1ujem%20o%20Repas%20turba%20v%C3%BDmenn%C3%BDm%20sp%C3%B4sobom%20aj%20oprava%20(Dohodou)." target="_blank" rel="noopener">Napísať na WhatsApp</a>
+              </div>
+              <p class="under-cta">Rýchla odpoveď na každý dopyt.</p>
+            </div><div><figure class="hero-fig"><img src="https://www.bazos.sk/img/1/288/198878288.jpg?t=1798436428" alt="Repas turba výmenným spôsobom aj oprava" loading="eager" decoding="async"></figure></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="tight"><div class="wrap"><div class="metrics"><div class="metric"><div class="metric-v">2 pracovné dni</div><div class="metric-l">maximálna dĺžka opravy</div></div><div class="metric"><div class="metric-v">12 mesiacov</div><div class="metric-l">záruka na turbodúchadlo</div></div><div class="metric"><div class="metric-v">2x týždenne</div><div class="metric-l">rozvoz v Košickom a Prešovskom kraji</div></div></div></div></section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-top">
+      <span class="eyebrow">Ponuka</span>
+      <h2>Čo ponúkam</h2>
+      <p>Konkrétne služby a podmienky — bez skrytých poplatkov.</p>
+    </div>
+    <div class="svc-grid"><article class="svc"><div class="svc-n">01</div><h3>Repas turba výmenným spôsobom</h3><p class="muted">Turbodúchadlo z nášho skladu dostanete na výmenu, to vaše si ponecháme.</p></article><article class="svc"><div class="svc-n">02</div><h3>Oprava turbodúchadla</h3><p class="muted">Ak potrebné turbo na výmenu nemáme, opravíme vaše — maximálne do 2 pracovných dní.</p></article><article class="svc"><div class="svc-n">03</div><h3>Predaj turbodúchadiel</h3><p class="muted">Turbá pre osobné vozidlá, nákladné vozidlá, poľnohospodárske a stavebné stroje.</p></article><article class="svc"><div class="svc-n">04</div><h3>Veľký sklad turbodúchadiel</h3><p class="muted">Disponujeme dostatočne veľkým skladom, aby ste turbo nemuseli dlho čakať.</p></article><article class="svc"><div class="svc-n">05</div><h3>Rozvoz po dvoch krajoch</h3><p class="muted">Košický a Prešovský kraj rozvážame 2x do týždňa — v utorok a vo štvrtok.</p></article></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">Výhody</span>
+        <h2 style="margin-top:14px">Prečo si vybrať práve mňa</h2>
+        <p class="muted" style="margin:16px 0 26px;font-size:17px">Pracujem na seba, preto si držím termíny aj cenu.</p>
+        <ul class="checks"><li><span class="ic ic-ok" aria-hidden="true">✓</span><span>Záruka 12 mesiacov na každé turbodúchadlo</span></li><li><span class="ic ic-ok" aria-hidden="true">✓</span><span>Ak nemáme turbo na výmenu, opravíme vaše</span></li><li><span class="ic ic-ok" aria-hidden="true">✓</span><span>Oprava trvá maximálne 2 pracovné dni</span></li><li><span class="ic ic-ok" aria-hidden="true">✓</span><span>Dostatočne veľký sklad turbodúchadiel</span></li><li><span class="ic ic-ok" aria-hidden="true">✓</span><span>Rozvoz v utorok a vo štvrtok</span></li></ul>
+      </div>
+      <div><div class="shots"><img src="https://www.bazos.sk/img/1t/288/198878288.jpg?t=1798436428" alt="Fotografia k ponuke" loading="lazy" decoding="async"></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-top" style="text-align:center;margin-left:auto;margin-right:auto">
+      <span class="eyebrow">Otázky</span>
+      <h2>Časté otázky</h2>
+    </div>
+    <div class="faq"><details class="faq-item"><summary><span>Čo ak nemáte turbodúchadlo, ktoré potrebujem?</span><i aria-hidden="true"></i></summary><p class="muted">Ak turbodúchadlo na výmenu nemáme, opravíme vaše vlastné.</p></details><details class="faq-item"><summary><span>Ako dlho trvá oprava turba?</span><i aria-hidden="true"></i></summary><p class="muted">Dĺžka opravy je maximálne 2 pracovné dni.</p></details><details class="faq-item"><summary><span>Akú záruku poskytujete?</span><i aria-hidden="true"></i></summary><p class="muted">Na turbodúchadlá poskytujeme záruku 12 mesiacov.</p></details><details class="faq-item"><summary><span>Dovážate turbodúchadlá aj ku mne?</span><i aria-hidden="true"></i></summary><p class="muted">Košický a Prešovský kraj rozvážame 2x do týždňa, v utorok a vo štvrtok.</p></details></div>
+  </div>
+</section>
+
+<section id="dopyt">
+  <div class="wrap">
+    <div class="sec-top">
+      <span class="eyebrow">Dopyt</span>
+      <h2>Nezáväzná cenová ponuka</h2>
+      <p>Vyplňte údaje — správa sa odošle priamo na WhatsApp.</p>
+    </div>
+    <div class="dopyt">
+      <div class="panel">
+        <form id="order-form">
+          <div class="field"><label for="of-name">Meno alebo firma</label><input id="of-name" required placeholder="Ján Novák"></div>
+          <div class="field"><label for="of-contact">Telefón alebo e-mail</label><input id="of-contact" required placeholder="0900 000 000"></div>
+          <div class="field"><label for="of-note">Čo potrebujete</label><textarea id="of-note" rows="4" placeholder="Rozsah, lokalita, termín"></textarea></div>
+          <button class="btn btn-main" type="submit">Odoslať dopyt</button>
+        </form>
+      </div>
+      <div class="panel">
+        <span class="eyebrow">Kontakt</span>
+        <h2 style="margin-top:14px;font-size:clamp(22px,2.6vw,30px)">Ozvem sa ešte dnes</h2>
+        <ul class="contact-list" style="margin-top:22px">
+          <li><span class="ic ic-ok">☎</span><a href="tel:+421944344053">0944 344 053</a></li>
+          <li><span class="ic ic-ok">⌖</span><span>Michalovce</span></li>
+          <li><span class="ic ic-ok">✓</span><span>Obhliadka a cenová ponuka zdarma</span></li>
+          <li><span class="ic ic-ok">✓</span><span>Rýchla odpoveď na každý dopyt.</span></li>
+        </ul>
+        <div class="cta"><a class="btn btn-ghost" href="https://wa.me/421944344053?text=Dobr%C3%BD%20de%C5%88%2C%20m%C3%A1m%20z%C3%A1ujem%20o%20Repas%20turba%20v%C3%BDmenn%C3%BDm%20sp%C3%B4sobom%20aj%20oprava%20(Dohodou)." target="_blank" rel="noopener">WhatsApp</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap">
+    <div class="cta-final">
+      <h2>Nezáväzne sa opýtajte ešte dnes</h2>
+      <p>Rýchla odpoveď na každý dopyt.</p>
+      <div class="cta">
+        <a class="btn btn-main" href="tel:+421944344053">Zavolať 0944 344 053</a>
+        <a class="btn btn-ghost" href="#dopyt">Poslať dopyt</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span>3H Slovakia s.r.o. · Michalovce</span>
+  <span><a href="tel:+421944344053">0944 344 053</a></span>
+</div></footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-main" href="tel:+421944344053">Zavolať</a>
+  <a class="btn btn-ghost" href="https://wa.me/421944344053?text=Dobr%C3%BD%20de%C5%88%2C%20m%C3%A1m%20z%C3%A1ujem%20o%20Repas%20turba%20v%C3%BDmenn%C3%BDm%20sp%C3%B4sobom%20aj%20oprava%20(Dohodou)." target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<script>
+(function(){
+  var f=document.getElementById('order-form');
+  if(!f)return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=(document.getElementById('of-name')||{}).value||'';
+    var k=(document.getElementById('of-contact')||{}).value||'';
+    var t=(document.getElementById('of-note')||{}).value||'';
+    var msg='Dobrý deň, mám záujem o Repas turba výmenným spôsobom aj oprava.\nMeno: '+n+'\nKontakt: '+k+'\n'+t;
+    window.open('https://wa.me/421944344053?text='+encodeURIComponent(msg),'_blank');
+  });
+})();
+</script>
+</body>
+</html>
